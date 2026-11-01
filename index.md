@@ -7,7 +7,6 @@ author_profile: true
 ---
 
 ## About me
-
 I am a 22 year old developer/consultant, with a bachelors degree in *programming and systems architecture*. I'm passionate about programming, and am constantly trying to learn as much as possible. This is what's spawned quite a few personal projects I'm doing alongside my degree, such as this one.
 
 but, WHOAMI?
@@ -34,3 +33,7 @@ International A-levels in physics, chemistry, pure mathematics and statistics. |
 #### Trondheim Cathedral School
 
 High school, qualifications for higher education, science focused. | 2019 - 2022
+
+
+## Membership
+![very cool fsf supporter badge](https://static.fsf.org/nosvn/associate/crm/7254894.png)
